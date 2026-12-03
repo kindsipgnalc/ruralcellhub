@@ -53,9 +53,24 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
 extern "C" int frost_crescent();
-extern "C" void cobalt_marble();
-extern "C" void lunar_crescent();
+extern "C" void amber_delta();
+extern "C" void swift_hollow();
 
 int main() {
     is_even();
@@ -64,7 +79,9 @@ int main() {
     vector_max();
     digit_sum();
     fibonacci_sum();
-    cobalt_marble();
-    lunar_crescent();
+    alternate_sum();
+    sum_pair();
+    amber_delta();
+    swift_hollow();
     return frost_crescent();
 }
