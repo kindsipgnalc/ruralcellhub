@@ -31,20 +31,40 @@ void vector_max() {
     (void)best;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
 extern "C" int frost_crescent();
-extern "C" void still_grove();
-extern "C" void golden_kite();
-extern "C" void brisk_summit();
-extern "C" void lucid_haven();
+extern "C" void cobalt_marble();
+extern "C" void lunar_crescent();
 
 int main() {
     is_even();
     half_value();
     sum_squares();
     vector_max();
-    still_grove();
-    golden_kite();
-    brisk_summit();
-    lucid_haven();
+    digit_sum();
+    fibonacci_sum();
+    cobalt_marble();
+    lunar_crescent();
     return frost_crescent();
 }
